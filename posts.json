@@ -1,0 +1,80 @@
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+ "id": "https://feed.nordesteroleplay.com.br/posts.json",
+ "type": "OrderedCollection",
+ "totalItems": 3,
+ "orderedItems": [
+  {
+   "id": "https://feed.nordesteroleplay.com.br/posts/maior-servidor/criar",
+   "type": "Create",
+   "actor": "https://feed.nordesteroleplay.com.br/perfil.json",
+   "published": "2026-12-12T12:30:00-03:00",
+   "object": {
+    "id": "https://feed.nordesteroleplay.com.br/posts/maior-servidor",
+    "type": "Note",
+    "url": "https://discord.gg/nordesteroleplay",
+    "published": "2026-12-12T12:30:00-03:00",
+    "attributedTo": "https://feed.nordesteroleplay.com.br/perfil.json",
+    "content": "<p>O maior servidor do Nordeste espera por você. Chegue junto e construa sua história!</p><p><a href=\"https://discord.gg/nordesteroleplay\">discord.gg/nordesteroleplay</a></p>",
+    "attachment": [
+     {
+      "type": "Document",
+      "mediaType": "image/webp",
+      "url": "https://feed.nordesteroleplay.com.br/img/maior-servidor.webp",
+      "name": "O maior servidor do Nordeste espera por você. Chegue junto e construa sua história!",
+      "width": 810,
+      "height": 1440
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://feed.nordesteroleplay.com.br/posts/whitelist/criar",
+   "type": "Create",
+   "actor": "https://feed.nordesteroleplay.com.br/perfil.json",
+   "published": "2026-12-12T12:20:00-03:00",
+   "object": {
+    "id": "https://feed.nordesteroleplay.com.br/posts/whitelist",
+    "type": "Note",
+    "url": "https://discord.gg/nordesteroleplay",
+    "published": "2026-12-12T12:20:00-03:00",
+    "attributedTo": "https://feed.nordesteroleplay.com.br/perfil.json",
+    "content": "<p>Quer jogar? Entre no nosso Discord e faça sua whitelist em 5 passos.</p><p><a href=\"https://discord.gg/nordesteroleplay\">discord.gg/nordesteroleplay</a></p>",
+    "attachment": [
+     {
+      "type": "Document",
+      "mediaType": "image/webp",
+      "url": "https://feed.nordesteroleplay.com.br/img/whitelist.webp",
+      "name": "Quer jogar? Entre no nosso Discord e faça sua whitelist em 5 passos.",
+      "width": 810,
+      "height": 1440
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://feed.nordesteroleplay.com.br/posts/criador/criar",
+   "type": "Create",
+   "actor": "https://feed.nordesteroleplay.com.br/perfil.json",
+   "published": "2026-12-12T12:10:00-03:00",
+   "object": {
+    "id": "https://feed.nordesteroleplay.com.br/posts/criador",
+    "type": "Note",
+    "url": "https://discord.gg/nordesteroleplay",
+    "published": "2026-12-12T12:10:00-03:00",
+    "attributedTo": "https://feed.nordesteroleplay.com.br/perfil.json",
+    "content": "<p>Faz live ou grava vídeos? Seja um criador da Nordeste.</p><p><a href=\"https://discord.gg/nordesteroleplay\">discord.gg/nordesteroleplay</a></p>",
+    "attachment": [
+     {
+      "type": "Document",
+      "mediaType": "image/webp",
+      "url": "https://feed.nordesteroleplay.com.br/img/criador.webp",
+      "name": "Faz live ou grava vídeos? Seja um criador da Nordeste.",
+      "width": 810,
+      "height": 1440
+     }
+    ]
+   }
+  }
+ ]
+}

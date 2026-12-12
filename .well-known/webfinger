@@ -1,0 +1,10 @@
+{
+ "subject": "acct:nordesterp@feed.nordesteroleplay.com.br",
+ "links": [
+  {
+   "rel": "self",
+   "type": "application/activity+json",
+   "href": "https://feed.nordesteroleplay.com.br/perfil.json"
+  }
+ ]
+}

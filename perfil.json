@@ -1,0 +1,14 @@
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+ "id": "https://feed.nordesteroleplay.com.br/perfil.json",
+ "type": "Person",
+ "preferredUsername": "nordesterp",
+ "name": "Nordeste RP",
+ "url": "https://discord.gg/nordesteroleplay",
+ "icon": {
+  "type": "Image",
+  "mediaType": "image/webp",
+  "url": "https://feed.nordesteroleplay.com.br/img/logo.webp"
+ },
+ "outbox": "https://feed.nordesteroleplay.com.br/posts.json"
+}
