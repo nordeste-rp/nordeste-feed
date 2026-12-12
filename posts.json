@@ -44,10 +44,10 @@
      {
       "type": "Document",
       "mediaType": "image/webp",
-      "url": "https://feed.nordesteroleplay.com.br/img/whitelist.webp",
+      "url": "https://feed.nordesteroleplay.com.br/img/whitelist-30fps.webp",
       "name": "Quer jogar? Entre no nosso Discord e faça sua whitelist em 5 passos.",
-      "width": 810,
-      "height": 1440
+      "width": 600,
+      "height": 1067
      }
     ]
    }
@@ -68,10 +68,10 @@
      {
       "type": "Document",
       "mediaType": "image/webp",
-      "url": "https://feed.nordesteroleplay.com.br/img/criador.webp",
+      "url": "https://feed.nordesteroleplay.com.br/img/criador-30fps.webp",
       "name": "Faz live ou grava vídeos? Seja um criador da Nordeste.",
-      "width": 810,
-      "height": 1440
+      "width": 600,
+      "height": 1067
      }
     ]
    }
